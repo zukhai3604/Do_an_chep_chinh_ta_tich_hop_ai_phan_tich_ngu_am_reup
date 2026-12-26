@@ -1,0 +1,73 @@
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+*.iml
+.vscode/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+auth.json
+**/google-services.json
+**/GoogleService-Info.plist
+*firebase-adminsdk*.json
+service-account*.json
+
+# Logs, Temp & Local Scripts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+tmp/
+temp/
+.restore_ai_coach/
+audit-out.json
+~$*
+
+# Flutter (vuile/)
+vuile/.dart_tool/
+vuile/.flutter-plugins
+vuile/.flutter-plugins-dependencies
+vuile/.pub-cache/
+vuile/.pub/
+vuile/build/
+vuile/coverage/
+vuile/android/.gradle/
+vuile/android/build/
+vuile/android/local.properties
+vuile/ios/Flutter/Flutter.podspec
+vuile/ios/Flutter/Generated.xcconfig
+vuile/ios/Flutter/ephemeral/
+vuile/ios/Pods/
+vuile/ios/.symlinks/
+vuile/macos/Flutter/ephemeral/
+vuile/windows/flutter/ephemeral/
+vuile/linux/flutter/ephemeral/
+
+# Whisper.cpp binaries & large models (keep source)
+whisper.cpp/build/
+whisper.cpp/models/*.bin
+
+# Laradock runtime data & logs (keep config)
+laradock/data/
+laradock/logs/
+laradock/.env
+
+# Cloudflared secrets
+cloudflared/.env
+
+# SQL dumps (keep schema and sanitized backup referenced in README)
+*.sql
+!vui_le_cms/database/schema/
+!vui_le_cms/database/vuile_db_backup.sql

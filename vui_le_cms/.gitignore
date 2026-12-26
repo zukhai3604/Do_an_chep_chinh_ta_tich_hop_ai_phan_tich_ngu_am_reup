@@ -1,0 +1,48 @@
+# Laravel dependencies & build
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+
+# Environment & Keys
+.env
+.env.backup
+.env.production
+/.phpunit.cache
+/storage/*.key
+/auth.json
+
+# Storage & Logs (keep directory structure via existing .gitignore files)
+/storage/logs/*.log
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitignore
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitignore
+/storage/framework/testing/*
+!/storage/framework/testing/.gitignore
+/storage/framework/views/*
+!/storage/framework/views/.gitignore
+/storage/app/public/audios/
+/storage/app/public/avatars/
+/storage/app/public/thumbnails/
+/storage/app/public/*.mp3
+/storage/app/private/audios/
+/storage/app/private/courses/
+/storage/app/private/thumbnails/
+/storage/app/private/*firebase-adminsdk*.json
+/storage/app/temp/*
+!/storage/app/temp/.gitignore
+
+# Local SQLite / temporary dumps
+/database/*.sqlite
+/database/*.sqlite-journal
+
+# IDE & Testing
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+/Homestead.json
+/Homestead.yaml
+.phpunit.result.cache

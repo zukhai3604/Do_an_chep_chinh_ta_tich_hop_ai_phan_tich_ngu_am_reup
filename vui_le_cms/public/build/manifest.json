@@ -1,0 +1,28 @@
+{
+  "resources/css/app.css": {
+    "file": "assets/app-DvS5U5oN.css",
+    "src": "resources/css/app.css",
+    "isEntry": true
+  },
+  "resources/css/cms-overrides.css": {
+    "file": "assets/cms-overrides-D-sxncGV.css",
+    "src": "resources/css/cms-overrides.css",
+    "isEntry": true
+  },
+  "resources/css/dashboard-insights.css": {
+    "file": "assets/dashboard-insights-C_hL5sUL.css",
+    "src": "resources/css/dashboard-insights.css",
+    "isEntry": true
+  },
+  "resources/css/filament-custom.css": {
+    "file": "assets/filament-custom-B9lhBeKv.css",
+    "src": "resources/css/filament-custom.css",
+    "isEntry": true
+  },
+  "resources/js/app.js": {
+    "file": "assets/app-taXXq4rK.js",
+    "name": "app",
+    "src": "resources/js/app.js",
+    "isEntry": true
+  }
+}

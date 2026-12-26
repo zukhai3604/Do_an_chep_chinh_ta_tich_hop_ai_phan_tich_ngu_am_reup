@@ -1,0 +1,13 @@
+services:
+	-
+		class: App\Rules\Architecture\NoModelInControllerRule
+		tags:
+			- phpstan.rules.rule
+
+parameters:
+    level: 5
+    paths:
+        - app
+    excludePaths:
+        - app/Providers/*
+        - app/Console/Commands/*

@@ -1,0 +1,40 @@
+/* Tailwind utilities for custom Filament views — supplemental, NOT a theme replacement */
+
+@import "tailwindcss/theme.css";
+@import "tailwindcss/utilities.css";
+
+@source "../../resources/views/filament/**/*.blade.php";
+@source "../../resources/views/components/**/*.blade.php";
+@source "../../app/Filament/**/*.php";
+
+@theme {
+    --font-sans: var(--font-family, 'Inter', ui-sans-serif, system-ui, sans-serif);
+    --font-serif: var(--font-family, 'Inter', ui-sans-serif, system-ui, sans-serif);
+    --font-mono: var(--font-family, 'Inter', ui-sans-serif, system-ui, sans-serif);
+
+    --color-primary-50: #f7f3f2;
+    --color-primary-100: #ede4e2;
+    --color-primary-200: #dbc9c5;
+    --color-primary-300: #c2a99f;
+    --color-primary-400: #a88578;
+    --color-primary-500: #4b2e2b;
+    --color-primary-600: #422824;
+    --color-primary-700: #36201d;
+    --color-primary-800: #2d1a18;
+    --color-primary-900: #241514;
+    --color-primary-950: #140b0a;
+}
+
+@layer components {
+    .word-badge {
+        @apply px-3 py-1.5 rounded-xl text-sm font-bold transition-all duration-200 shadow-sm border-2;
+    }
+
+    .word-badge-selected {
+        @apply bg-primary-500 text-white border-primary-600 scale-105 shadow-sm;
+    }
+
+    .word-badge-unselected {
+        @apply bg-white text-slate-700 border-slate-100 hover:border-slate-300 hover:bg-slate-50;
+    }
+}

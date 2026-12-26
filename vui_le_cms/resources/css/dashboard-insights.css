@@ -1,0 +1,455 @@
+/* Unified insights page — layout, spacing, readability */
+
+.fi-body.cms-insights {
+    background: rgb(248 250 252);
+}
+
+.fi-body.cms-insights .fi-main-ctn {
+    background: transparent;
+}
+
+/* Hero chart — luôn đầu trang, tách khỏi section box */
+.fi-body.cms-insights .cms-insights-hero {
+    margin-bottom: 0.5rem;
+}
+
+.fi-body.cms-insights .cms-insights-hero .fi-wi-chart {
+    border-radius: 1rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    background: white;
+    box-shadow: 0 2px 8px rgb(15 23 42 / 0.06);
+}
+
+/* Section blocks */
+.fi-body.cms-insights .cms-insights-section {
+    border-radius: 1rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    background: white;
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+    margin-top: 0.75rem;
+}
+
+.fi-body.cms-insights .cms-insights-section .fi-section-content-ctn {
+    padding-top: 0.25rem;
+}
+
+.fi-body.cms-insights .cms-insights-section .fi-section-header {
+    padding: 0.875rem 1rem 0.5rem;
+}
+
+.fi-body.cms-insights .cms-insights-section .fi-section-header-heading {
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: rgb(30 41 59);
+}
+
+.fi-body.cms-insights .cms-insights-section .fi-section-header-description {
+    font-size: 0.75rem;
+    color: rgb(100 116 139);
+}
+
+.fi-body.cms-insights .fi-page-header {
+    margin-bottom: 0.5rem;
+}
+
+/* Widget grid breathing room */
+.fi-body.cms-insights .fi-wi-widget {
+    gap: 0;
+}
+
+.fi-body.cms-insights .fi-wi-widget > * {
+    height: 100%;
+}
+
+/* KPI cards — compact, clean */
+.fi-body.cms-insights .fi-wi-stats-overview-stat {
+    border-radius: 0.875rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    box-shadow: 0 1px 2px rgb(15 23 42 / 0.04);
+    background: white;
+}
+
+.fi-body.cms-insights .fi-wi-stats-overview-stat-label {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: rgb(100 116 139);
+}
+
+.fi-body.cms-insights .fi-wi-stats-overview-stat-value {
+    font-size: 1.375rem;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+}
+
+.fi-body.cms-insights .fi-wi-stats-overview-stat-description {
+    font-size: 0.6875rem;
+    line-height: 1.35;
+}
+
+/* Charts — prominent, light card */
+.fi-body.cms-insights .fi-wi-chart {
+    border-radius: 1rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    background: white;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 0.05);
+    padding: 0.25rem;
+}
+
+.fi-body.cms-insights .fi-wi-chart .fi-section-header {
+    padding-bottom: 0.25rem;
+}
+
+.fi-body.cms-insights .fi-wi-chart-canvas-ctn {
+    min-height: 260px;
+}
+
+/* Tables — uniform card height in 2-col layout */
+.fi-body.cms-insights .fi-wi-table {
+    border-radius: 1rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    background: white;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 0.05);
+    overflow: hidden;
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-header-cell {
+    font-size: 0.6875rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: rgb(100 116 139);
+    background: rgb(248 250 252);
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-row {
+    background: white;
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-row:hover {
+    background: rgb(248 250 252 / 0.8);
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-empty-state {
+    color: rgb(100 116 139);
+    background: rgb(248 250 252 / 0.5);
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-empty-state-heading {
+    color: rgb(71 85 105);
+    font-weight: 600;
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-empty-state-description {
+    color: rgb(148 163 184);
+}
+
+.fi-body.cms-insights .fi-wi-table .fi-ta-header {
+    background: rgb(248 250 252);
+}
+
+/* Live panels (custom blade widgets) */
+.cms-insights-panel {
+    height: 100%;
+    border-radius: 1rem;
+    border: 1px solid rgb(226 232 240 / 0.9);
+    background: white;
+    box-shadow: 0 1px 3px rgb(15 23 42 / 0.05);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+.cms-insights-panel__head-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.cms-insights-panel__more {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: rgb(37 99 235);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.5rem;
+    border: 1px solid rgb(191 219 254);
+    background: rgb(239 246 255);
+}
+
+.cms-insights-panel__more:hover {
+    color: rgb(29 78 216);
+    background: rgb(219 234 254);
+}
+
+.cms-insights-panel__more-icon {
+    width: 0.875rem;
+    height: 0.875rem;
+}
+
+.cms-insights-section__more,
+.cms-insights-back-link {
+    font-weight: 600;
+    color: rgb(37 99 235);
+    text-decoration: none;
+}
+
+.cms-insights-section__more:hover,
+.cms-insights-back-link:hover {
+    color: rgb(29 78 216);
+    text-decoration: underline;
+}
+
+.cms-insights-panel--table .cms-insights-panel__body--table {
+    padding: 0;
+}
+
+.cms-insights-panel--table .cms-insights-panel__body--table .fi-ta-ctn {
+    border: 0;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.cms-insights-panel__head {
+    padding: 1rem 1.125rem 0.75rem;
+    border-bottom: 1px solid rgb(241 245 249);
+    background: rgb(248 250 252 / 0.6);
+}
+
+.cms-insights-panel__title {
+    margin: 0;
+    font-size: 0.9375rem;
+    font-weight: 700;
+    color: rgb(15 23 42);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cms-insights-panel__title-dot {
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 9999px;
+    background: rgb(16 185 129);
+    box-shadow: 0 0 0 3px rgb(16 185 129 / 0.2);
+    flex-shrink: 0;
+}
+
+.cms-insights-panel__desc {
+    margin: 0.35rem 0 0;
+    font-size: 0.75rem;
+    color: rgb(100 116 139);
+    line-height: 1.4;
+}
+
+.cms-insights-panel__body {
+    flex: 1;
+    min-height: 0;
+    padding: 0.75rem;
+    overflow-y: auto;
+    max-height: 22rem;
+}
+
+.cms-insights-panel__body--tall {
+    max-height: 24rem;
+}
+
+.cms-insights-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.cms-insights-list-item {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.625rem 0.75rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgb(241 245 249);
+    background: rgb(248 250 252 / 0.5);
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.cms-insights-list-item:hover {
+    background: white;
+    border-color: rgb(226 232 240);
+}
+
+.cms-insights-list-item__avatar {
+    position: relative;
+    flex-shrink: 0;
+}
+
+.cms-insights-list-item__avatar img {
+    width: 2.5rem;
+    height: 2.5rem;
+    border-radius: 9999px;
+    object-fit: cover;
+    border: 2px solid white;
+    box-shadow: 0 0 0 1px rgb(226 232 240);
+}
+
+.cms-insights-list-item__online {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 9999px;
+    background: rgb(16 185 129);
+    border: 2px solid white;
+}
+
+.cms-insights-list-item__main {
+    flex: 1;
+    min-width: 0;
+}
+
+.cms-insights-list-item__name {
+    font-size: 0.8125rem;
+    font-weight: 700;
+    color: rgb(15 23 42);
+    text-decoration: none;
+}
+
+.cms-insights-list-item__name:hover {
+    color: rgb(75 46 43);
+    text-decoration: underline;
+}
+
+.cms-insights-list-item__meta {
+    font-size: 0.6875rem;
+    color: rgb(100 116 139);
+    margin-top: 0.125rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.cms-insights-list-item__time {
+    font-size: 0.6875rem;
+    color: rgb(148 163 184);
+    margin-top: 0.125rem;
+}
+
+.cms-insights-empty {
+    text-align: center;
+    padding: 2rem 1rem;
+    color: rgb(148 163 184);
+}
+
+.cms-insights-empty__icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin: 0 auto 0.75rem;
+    color: rgb(203 213 225);
+}
+
+.cms-insights-empty__title {
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: rgb(100 116 139);
+}
+
+.cms-insights-empty__sub {
+    font-size: 0.6875rem;
+    margin-top: 0.25rem;
+    color: rgb(148 163 184);
+}
+
+/* Activity feed type badges */
+.cms-insights-activity-icon {
+    position: absolute;
+    right: -2px;
+    bottom: -2px;
+    width: 1.125rem;
+    height: 1.125rem;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid white;
+}
+
+.cms-insights-activity-icon--play { background: rgb(99 102 241); }
+.cms-insights-activity-icon--done { background: rgb(16 185 129); }
+.cms-insights-activity-icon--attempt { background: rgb(245 158 11); }
+
+.cms-insights-activity-icon svg {
+    width: 0.625rem;
+    height: 0.625rem;
+    color: white;
+}
+
+.cms-insights-activity-text {
+    font-size: 0.8125rem;
+    color: rgb(51 65 85);
+    line-height: 1.45;
+}
+
+.cms-insights-activity-text strong {
+    color: rgb(15 23 42);
+    font-weight: 700;
+}
+
+.cms-insights-activity-link {
+    color: rgb(75 46 43);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.cms-insights-activity-link:hover {
+    text-decoration: underline;
+}
+
+.cms-insights-activity-muted {
+    color: rgb(100 116 139);
+}
+
+.cms-insights-activity-accent--ok { color: rgb(5 150 105); font-weight: 600; }
+.cms-insights-activity-accent--warn { color: rgb(217 119 6); font-weight: 600; }
+
+/* Section divider label between widget groups */
+.cms-insights-section-label {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.25rem 0 0.5rem;
+    font-size: 0.6875rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgb(100 116 139);
+}
+
+.cms-insights-section-label::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: rgb(226 232 240);
+}
+
+/* Alerts row — softer when empty */
+.cms-insights-alerts-clear .fi-wi-stats-overview-stat {
+    border-color: rgb(167 243 208);
+    background: rgb(236 253 245 / 0.5);
+}
+
+@media (max-width: 1024px) {
+    .fi-body.cms-insights .fi-wi-chart-canvas-ctn {
+        min-height: 220px;
+    }
+
+    .cms-insights-panel__body {
+        max-height: 18rem;
+    }
+}
